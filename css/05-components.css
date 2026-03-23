@@ -5,30 +5,3 @@
    affect the box size calculations.
 */
 
-.site-header {
-    background-color: var(--color-header);
-    outline: 2px dashed var(--color-outline-header);
-}
-
-.site-footer {
-    background-color: var(--color-footer);
-    outline: 2px dashed var(--color-outline-footer);
-}
-
-.main-content {
-    background-color: var(--color-main);
-    outline: 2px dashed var(--color-outline-main);
-}
-
-.sidebar-left, 
-.sidebar-right {
-    background-color: var(--color-aside);
-    outline: 2px dashed var(--color-outline-aside);
-}
-
-/* Navigation Specifics */
-.site-header nav {
-    margin-top: var(--space-sm);
-    display: flex;
-    gap: var(--space-md); /* Flex gap for spacing links */
-}
