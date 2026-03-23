@@ -1,0 +1,60 @@
+/* 
+   LAYOUT ARCHITECTURE
+   Strategy: Mobile First Flexbox
+   Source: MDN Flexbox Guide
+*/
+
+/* --- 1. Body Flex Column (Sticky Footer Setup) --- */
+body {
+    display: flex;
+    flex-direction: column;
+    /* Ensures footer pushes to bottom even if content is short */
+    min-height: 100vh; 
+}
+
+/* --- 2. Header & Footer (Natural Height) --- */
+.site-header, 
+.site-footer {
+    padding: var(--space-md);
+    /* They naturally take content height */
+}
+
+/* --- 3. The Wrapper (The Magic Part) --- */
+.layout-wrapper {
+    display: flex;
+    /* MOBILE DEFAULT: Stack vertically (column) */
+    flex-direction: column; 
+    /* FLEX-GROW: This pushes the footer down */
+    flex: 1; 
+    width: 100%;
+}
+
+/* --- 4. Sidebars & Main (Mobile Styles) --- */
+.sidebar-left, 
+.sidebar-right, 
+.main-content {
+    padding: var(--space-md);
+    /* On mobile, they take full width */
+    width: 100%; 
+}
+
+/* --- 5. Desktop Media Query --- */
+/* When screen is wider than 768px, switch to Row layout */
+@media (min-width: 768px) {
+    
+    .layout-wrapper {
+        /* Switch from Column to Row */
+        flex-direction: row; 
+    }
+
+    .sidebar-left, 
+    .sidebar-right {
+        /* Fixed width for sidebars on desktop */
+        flex: 0 0 200px; 
+    }
+
+    .main-content {
+        /* Grow to fill remaining space */
+        flex: 1; 
+    }
+}
