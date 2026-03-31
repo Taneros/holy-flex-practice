@@ -4,6 +4,7 @@
    Source: W3C CSS Custom Properties
 */
 
+/* etiketa html */
 :root {
     /* --- Debug Palette (High Contrast) --- */
     --color-header: rgba(255, 0, 0, 0.1);      /* Light Red */

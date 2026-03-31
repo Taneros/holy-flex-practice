@@ -24,7 +24,7 @@ h1, h2, h3 {
 h1 { font-size: 2rem; }
 h2 { font-size: 1.5rem; }
 
-/* 4. Links */
+/* 4. Links anchor */
 a {
     color: var(--color-nav-link);
     text-decoration: none;
